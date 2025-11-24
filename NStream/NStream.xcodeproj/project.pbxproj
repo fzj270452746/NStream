@@ -1,0 +1,582 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		2874D5E02ED4446B0076A641 /* JiaouysTrabs.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 2874D5DF2ED4446B0076A641 /* JiaouysTrabs.xcframework */; };
+		BAD41FF8005E1F3D4E081D5F /* Pods_NStream.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 3FDA5086AD73741CE6E24914 /* Pods_NStream.framework */; };
+		FE69A72D2ECE055600B0E7D1 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = FE69A7222ECE055600B0E7D1 /* Assets.xcassets */; };
+		FE69A72F2ECE055600B0E7D1 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = FE69A7252ECE055600B0E7D1 /* LaunchScreen.storyboard */; };
+		FE69A7302ECE055600B0E7D1 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = FE69A7272ECE055600B0E7D1 /* Main.storyboard */; };
+		FE69A7322ECE055600B0E7D1 /* NStream.xcdatamodeld in Sources */ = {isa = PBXBuildFile; fileRef = FE69A7282ECE055600B0E7D1 /* NStream.xcdatamodeld */; };
+		FE69A7482ECE08FE00B0E7D1 /* MahjongArenaViewController+Gameplay.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE69A73E2ECE08FE00B0E7D1 /* MahjongArenaViewController+Gameplay.swift */; };
+		FE69A7492ECE08FE00B0E7D1 /* IntroductionViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE69A73B2ECE08FE00B0E7D1 /* IntroductionViewController.swift */; };
+		FE69A74A2ECE08FE00B0E7D1 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE69A7452ECE08FE00B0E7D1 /* SceneDelegate.swift */; };
+		FE69A74B2ECE08FE00B0E7D1 /* StreamModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE69A7462ECE08FE00B0E7D1 /* StreamModel.swift */; };
+		FE69A74C2ECE08FE00B0E7D1 /* ChronicleRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE69A7382ECE08FE00B0E7D1 /* ChronicleRepository.swift */; };
+		FE69A74D2ECE08FE00B0E7D1 /* NavigationComponents.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE69A7422ECE08FE00B0E7D1 /* NavigationComponents.swift */; };
+		FE69A74E2ECE08FE00B0E7D1 /* InstructionViewController+Setup.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE69A73A2ECE08FE00B0E7D1 /* InstructionViewController+Setup.swift */; };
+		FE69A74F2ECE08FE00B0E7D1 /* IntroductionViewController+Setup.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE69A73C2ECE08FE00B0E7D1 /* IntroductionViewController+Setup.swift */; };
+		FE69A7502ECE08FE00B0E7D1 /* MahjongTileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE69A7402ECE08FE00B0E7D1 /* MahjongTileView.swift */; };
+		FE69A7512ECE08FE00B0E7D1 /* MahjongVitality.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE69A7412ECE08FE00B0E7D1 /* MahjongVitality.swift */; };
+		FE69A7522ECE08FE00B0E7D1 /* RecordArchiveViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE69A7432ECE08FE00B0E7D1 /* RecordArchiveViewController.swift */; };
+		FE69A7532ECE08FE00B0E7D1 /* RecordArchiveViewController+Setup.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE69A7442ECE08FE00B0E7D1 /* RecordArchiveViewController+Setup.swift */; };
+		FE69A7542ECE08FE00B0E7D1 /* InstructionViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE69A7392ECE08FE00B0E7D1 /* InstructionViewController.swift */; };
+		FE69A7552ECE08FE00B0E7D1 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE69A7372ECE08FE00B0E7D1 /* AppDelegate.swift */; };
+		FE69A7562ECE08FE00B0E7D1 /* MahjongArenaViewController+Setup.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE69A73F2ECE08FE00B0E7D1 /* MahjongArenaViewController+Setup.swift */; };
+		FE69A7572ECE08FE00B0E7D1 /* MahjongArenaViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE69A73D2ECE08FE00B0E7D1 /* MahjongArenaViewController.swift */; };
+		FE69A7582ECE08FE00B0E7D1 /* UIView+Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE69A7472ECE08FE00B0E7D1 /* UIView+Extensions.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		2874D5DF2ED4446B0076A641 /* JiaouysTrabs.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; path = JiaouysTrabs.xcframework; sourceTree = "<group>"; };
+		3250296DC20F7AB1E1367476 /* Pods-NStream.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-NStream.release.xcconfig"; path = "Target Support Files/Pods-NStream/Pods-NStream.release.xcconfig"; sourceTree = "<group>"; };
+		3FDA5086AD73741CE6E24914 /* Pods_NStream.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_NStream.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		C581957FB0E527380CE6EF27 /* Pods-NStream.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-NStream.debug.xcconfig"; path = "Target Support Files/Pods-NStream/Pods-NStream.debug.xcconfig"; sourceTree = "<group>"; };
+		FE69A7062ECE051E00B0E7D1 /* NStream.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = NStream.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		FE69A7222ECE055600B0E7D1 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		FE69A7232ECE055600B0E7D1 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		FE69A7242ECE055600B0E7D1 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		FE69A7262ECE055600B0E7D1 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		FE69A72C2ECE055600B0E7D1 /* NStream.xcdatamodel */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcdatamodel; path = NStream.xcdatamodel; sourceTree = "<group>"; };
+		FE69A7372ECE08FE00B0E7D1 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		FE69A7382ECE08FE00B0E7D1 /* ChronicleRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChronicleRepository.swift; sourceTree = "<group>"; };
+		FE69A7392ECE08FE00B0E7D1 /* InstructionViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InstructionViewController.swift; sourceTree = "<group>"; };
+		FE69A73A2ECE08FE00B0E7D1 /* InstructionViewController+Setup.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "InstructionViewController+Setup.swift"; sourceTree = "<group>"; };
+		FE69A73B2ECE08FE00B0E7D1 /* IntroductionViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IntroductionViewController.swift; sourceTree = "<group>"; };
+		FE69A73C2ECE08FE00B0E7D1 /* IntroductionViewController+Setup.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "IntroductionViewController+Setup.swift"; sourceTree = "<group>"; };
+		FE69A73D2ECE08FE00B0E7D1 /* MahjongArenaViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MahjongArenaViewController.swift; sourceTree = "<group>"; };
+		FE69A73E2ECE08FE00B0E7D1 /* MahjongArenaViewController+Gameplay.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "MahjongArenaViewController+Gameplay.swift"; sourceTree = "<group>"; };
+		FE69A73F2ECE08FE00B0E7D1 /* MahjongArenaViewController+Setup.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "MahjongArenaViewController+Setup.swift"; sourceTree = "<group>"; };
+		FE69A7402ECE08FE00B0E7D1 /* MahjongTileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MahjongTileView.swift; sourceTree = "<group>"; };
+		FE69A7412ECE08FE00B0E7D1 /* MahjongVitality.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MahjongVitality.swift; sourceTree = "<group>"; };
+		FE69A7422ECE08FE00B0E7D1 /* NavigationComponents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NavigationComponents.swift; sourceTree = "<group>"; };
+		FE69A7432ECE08FE00B0E7D1 /* RecordArchiveViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecordArchiveViewController.swift; sourceTree = "<group>"; };
+		FE69A7442ECE08FE00B0E7D1 /* RecordArchiveViewController+Setup.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "RecordArchiveViewController+Setup.swift"; sourceTree = "<group>"; };
+		FE69A7452ECE08FE00B0E7D1 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		FE69A7462ECE08FE00B0E7D1 /* StreamModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StreamModel.swift; sourceTree = "<group>"; };
+		FE69A7472ECE08FE00B0E7D1 /* UIView+Extensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "UIView+Extensions.swift"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		FE69A7032ECE051E00B0E7D1 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BAD41FF8005E1F3D4E081D5F /* Pods_NStream.framework in Frameworks */,
+				2874D5E02ED4446B0076A641 /* JiaouysTrabs.xcframework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		41F355687244A4234511B49B /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				3FDA5086AD73741CE6E24914 /* Pods_NStream.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		825FDE5C68F2032E1310FFB2 /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				C581957FB0E527380CE6EF27 /* Pods-NStream.debug.xcconfig */,
+				3250296DC20F7AB1E1367476 /* Pods-NStream.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
+		FE69A6FD2ECE051E00B0E7D1 = {
+			isa = PBXGroup;
+			children = (
+				FE69A72B2ECE055600B0E7D1 /* NStream */,
+				FE69A7072ECE051E00B0E7D1 /* Products */,
+				825FDE5C68F2032E1310FFB2 /* Pods */,
+				41F355687244A4234511B49B /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+		FE69A7072ECE051E00B0E7D1 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				FE69A7062ECE051E00B0E7D1 /* NStream.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		FE69A72B2ECE055600B0E7D1 /* NStream */ = {
+			isa = PBXGroup;
+			children = (
+				FE69A75C2ECE1F5800B0E7D1 /* ChroIns */,
+				FE69A7592ECE1F5000B0E7D1 /* Mahjong */,
+				FE69A75B2ECE1F5600B0E7D1 /* Navi */,
+				FE69A75A2ECE1F5300B0E7D1 /* Record */,
+				FE69A75D2ECE1F9C00B0E7D1 /* ModelExtesion */,
+				FE69A7222ECE055600B0E7D1 /* Assets.xcassets */,
+				FE69A7232ECE055600B0E7D1 /* Info.plist */,
+				FE69A7252ECE055600B0E7D1 /* LaunchScreen.storyboard */,
+				2874D5DF2ED4446B0076A641 /* JiaouysTrabs.xcframework */,
+				FE69A7272ECE055600B0E7D1 /* Main.storyboard */,
+				FE69A7282ECE055600B0E7D1 /* NStream.xcdatamodeld */,
+				FE69A7372ECE08FE00B0E7D1 /* AppDelegate.swift */,
+				FE69A7452ECE08FE00B0E7D1 /* SceneDelegate.swift */,
+			);
+			path = NStream;
+			sourceTree = "<group>";
+		};
+		FE69A7592ECE1F5000B0E7D1 /* Mahjong */ = {
+			isa = PBXGroup;
+			children = (
+				FE69A73D2ECE08FE00B0E7D1 /* MahjongArenaViewController.swift */,
+				FE69A73E2ECE08FE00B0E7D1 /* MahjongArenaViewController+Gameplay.swift */,
+				FE69A73F2ECE08FE00B0E7D1 /* MahjongArenaViewController+Setup.swift */,
+				FE69A7402ECE08FE00B0E7D1 /* MahjongTileView.swift */,
+				FE69A7412ECE08FE00B0E7D1 /* MahjongVitality.swift */,
+			);
+			path = Mahjong;
+			sourceTree = "<group>";
+		};
+		FE69A75A2ECE1F5300B0E7D1 /* Record */ = {
+			isa = PBXGroup;
+			children = (
+				FE69A7432ECE08FE00B0E7D1 /* RecordArchiveViewController.swift */,
+				FE69A7442ECE08FE00B0E7D1 /* RecordArchiveViewController+Setup.swift */,
+			);
+			path = Record;
+			sourceTree = "<group>";
+		};
+		FE69A75B2ECE1F5600B0E7D1 /* Navi */ = {
+			isa = PBXGroup;
+			children = (
+				FE69A7422ECE08FE00B0E7D1 /* NavigationComponents.swift */,
+			);
+			path = Navi;
+			sourceTree = "<group>";
+		};
+		FE69A75C2ECE1F5800B0E7D1 /* ChroIns */ = {
+			isa = PBXGroup;
+			children = (
+				FE69A7382ECE08FE00B0E7D1 /* ChronicleRepository.swift */,
+				FE69A7392ECE08FE00B0E7D1 /* InstructionViewController.swift */,
+				FE69A73A2ECE08FE00B0E7D1 /* InstructionViewController+Setup.swift */,
+				FE69A73B2ECE08FE00B0E7D1 /* IntroductionViewController.swift */,
+				FE69A73C2ECE08FE00B0E7D1 /* IntroductionViewController+Setup.swift */,
+			);
+			path = ChroIns;
+			sourceTree = "<group>";
+		};
+		FE69A75D2ECE1F9C00B0E7D1 /* ModelExtesion */ = {
+			isa = PBXGroup;
+			children = (
+				FE69A7462ECE08FE00B0E7D1 /* StreamModel.swift */,
+				FE69A7472ECE08FE00B0E7D1 /* UIView+Extensions.swift */,
+			);
+			path = ModelExtesion;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		FE69A7052ECE051E00B0E7D1 /* NStream */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FE69A71C2ECE052000B0E7D1 /* Build configuration list for PBXNativeTarget "NStream" */;
+			buildPhases = (
+				1B249CA92C994200D91294E9 /* [CP] Check Pods Manifest.lock */,
+				FE69A7022ECE051E00B0E7D1 /* Sources */,
+				FE69A7032ECE051E00B0E7D1 /* Frameworks */,
+				FE69A7042ECE051E00B0E7D1 /* Resources */,
+				E65329DC15908D6488995B68 /* [CP] Embed Pods Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = NStream;
+			productName = NStream;
+			productReference = FE69A7062ECE051E00B0E7D1 /* NStream.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		FE69A6FE2ECE051E00B0E7D1 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1630;
+				LastUpgradeCheck = 1630;
+				TargetAttributes = {
+					FE69A7052ECE051E00B0E7D1 = {
+						CreatedOnToolsVersion = 16.3;
+						LastSwiftMigration = 1630;
+					};
+				};
+			};
+			buildConfigurationList = FE69A7012ECE051E00B0E7D1 /* Build configuration list for PBXProject "NStream" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = FE69A6FD2ECE051E00B0E7D1;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = FE69A7072ECE051E00B0E7D1 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				FE69A7052ECE051E00B0E7D1 /* NStream */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		FE69A7042ECE051E00B0E7D1 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FE69A72D2ECE055600B0E7D1 /* Assets.xcassets in Resources */,
+				FE69A72F2ECE055600B0E7D1 /* LaunchScreen.storyboard in Resources */,
+				FE69A7302ECE055600B0E7D1 /* Main.storyboard in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		1B249CA92C994200D91294E9 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-NStream-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		E65329DC15908D6488995B68 /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-NStream/Pods-NStream-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			inputPaths = (
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-NStream/Pods-NStream-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-NStream/Pods-NStream-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		FE69A7022ECE051E00B0E7D1 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FE69A7322ECE055600B0E7D1 /* NStream.xcdatamodeld in Sources */,
+				FE69A7482ECE08FE00B0E7D1 /* MahjongArenaViewController+Gameplay.swift in Sources */,
+				FE69A7492ECE08FE00B0E7D1 /* IntroductionViewController.swift in Sources */,
+				FE69A74A2ECE08FE00B0E7D1 /* SceneDelegate.swift in Sources */,
+				FE69A74B2ECE08FE00B0E7D1 /* StreamModel.swift in Sources */,
+				FE69A74C2ECE08FE00B0E7D1 /* ChronicleRepository.swift in Sources */,
+				FE69A74D2ECE08FE00B0E7D1 /* NavigationComponents.swift in Sources */,
+				FE69A74E2ECE08FE00B0E7D1 /* InstructionViewController+Setup.swift in Sources */,
+				FE69A74F2ECE08FE00B0E7D1 /* IntroductionViewController+Setup.swift in Sources */,
+				FE69A7502ECE08FE00B0E7D1 /* MahjongTileView.swift in Sources */,
+				FE69A7512ECE08FE00B0E7D1 /* MahjongVitality.swift in Sources */,
+				FE69A7522ECE08FE00B0E7D1 /* RecordArchiveViewController.swift in Sources */,
+				FE69A7532ECE08FE00B0E7D1 /* RecordArchiveViewController+Setup.swift in Sources */,
+				FE69A7542ECE08FE00B0E7D1 /* InstructionViewController.swift in Sources */,
+				FE69A7552ECE08FE00B0E7D1 /* AppDelegate.swift in Sources */,
+				FE69A7562ECE08FE00B0E7D1 /* MahjongArenaViewController+Setup.swift in Sources */,
+				FE69A7572ECE08FE00B0E7D1 /* MahjongArenaViewController.swift in Sources */,
+				FE69A7582ECE08FE00B0E7D1 /* UIView+Extensions.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		FE69A7252ECE055600B0E7D1 /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				FE69A7242ECE055600B0E7D1 /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+		FE69A7272ECE055600B0E7D1 /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				FE69A7262ECE055600B0E7D1 /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		FE69A71D2ECE052000B0E7D1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = C581957FB0E527380CE6EF27 /* Pods-NStream.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEPLOYMENT_POSTPROCESSING = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = NStream/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Mahjong Number Stream";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.NStream.Nuem;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		FE69A71E2ECE052000B0E7D1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 3250296DC20F7AB1E1367476 /* Pods-NStream.release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEPLOYMENT_POSTPROCESSING = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = NStream/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Mahjong Number Stream";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.NStream.Nuem;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		FE69A71F2ECE052000B0E7D1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		FE69A7202ECE052000B0E7D1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		FE69A7012ECE051E00B0E7D1 /* Build configuration list for PBXProject "NStream" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FE69A71F2ECE052000B0E7D1 /* Debug */,
+				FE69A7202ECE052000B0E7D1 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		FE69A71C2ECE052000B0E7D1 /* Build configuration list for PBXNativeTarget "NStream" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FE69A71D2ECE052000B0E7D1 /* Debug */,
+				FE69A71E2ECE052000B0E7D1 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCVersionGroup section */
+		FE69A7282ECE055600B0E7D1 /* NStream.xcdatamodeld */ = {
+			isa = XCVersionGroup;
+			children = (
+				FE69A72C2ECE055600B0E7D1 /* NStream.xcdatamodel */,
+			);
+			currentVersion = FE69A72C2ECE055600B0E7D1 /* NStream.xcdatamodel */;
+			path = NStream.xcdatamodeld;
+			sourceTree = "<group>";
+			versionGroupType = wrapper.xcdatamodel;
+		};
+/* End XCVersionGroup section */
+	};
+	rootObject = FE69A6FE2ECE051E00B0E7D1 /* Project object */;
+}
